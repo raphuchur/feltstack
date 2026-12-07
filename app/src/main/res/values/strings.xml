@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">FeltStack</string>
+    <string name="tagline">Lokale Chip- &amp; Pot-Bank für Live-Tische</string>
+    <string name="lobby_host_table">Tisch eröffnen</string>
+    <string name="lobby_join_table">Tisch beitreten</string>
+    <string name="lobby_pass_and_play">Single-Tablet</string>
+    <string name="lobby_presets_title">Gespeicherte Tisch-Presets</string>
+    <string name="lobby_history_title">Session-Historie</string>
+    <string name="mode_poker_engine">Poker-Engine</string>
+    <string name="mode_free_tracker">Freier Tracker</string>
+    <string name="tablet_mode_board">Tisch-Board</string>
+    <string name="tablet_mode_pass_and_play">Pass-and-Play</string>
+    <string name="action_fold">Fold</string>
+    <string name="action_check">Check</string>
+    <string name="action_call">Call</string>
+    <string name="action_bet">Bet</string>
+    <string name="action_raise">Raise</string>
+    <string name="action_all_in">All-in</string>
+    <string name="action_rebuy">Rebuy</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_award_pot">Pot auszahlen</string>
+    <string name="action_new_hand">Neue Hand</string>
+    <string name="action_next_round">Nächste Runde</string>
+    <string name="rebuy_pending_title">Offene Rebuy-Anfragen</string>
+    <string name="event_log_title">Aktions-Verlauf</string>
+    <string name="cd_back">Zurück</string>
+    <string name="cd_hero_felt">Smaragdgrüner Spieltisch im Club-Design</string>
+    <string name="cd_dealer_button">Dealer-Button</string>
+    <string name="cd_rebuy_badge">Offene Rebuy-Anfragen anzeigen</string>
+    <string name="cd_event_log">Aktions-Verlauf öffnen</string>
+    <string name="cd_host_controls">Host-Steuerung öffnen</string>
+    <string name="cd_switch_view">Ansicht wechseln</string>
+</resources>

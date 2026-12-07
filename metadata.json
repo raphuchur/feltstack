@@ -1,0 +1,6 @@
+{
+  "name": "FeltStack",
+  "description": "Lokale digitale Chip- und Pot-App für Live-Kartenspiele mit Poker-Engine, Side-Pots, Freiem Tracker, LAN-Sync und Tablet-Modi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
