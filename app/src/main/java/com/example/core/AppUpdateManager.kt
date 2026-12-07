@@ -126,7 +126,7 @@ class UpdatePreferences(context: Context) {
     fun getGithubRepo(): String {
         val stored = prefs.getString(KEY_GITHUB_REPO, null)?.trim()
         if (!stored.isNullOrBlank()) return stored
-        return BuildConfig.GITHUB_REPO.trim()
+        return BuildConfig.GITHUB_REPO.trim().ifBlank { DEFAULT_GITHUB_REPO }
     }
 
     fun setGithubRepo(repo: String) {
@@ -152,6 +152,7 @@ class UpdatePreferences(context: Context) {
         private const val KEY_FREQUENCY = "update_check_frequency"
         private const val KEY_LAST_CHECK = "update_last_check_ts"
         private const val KEY_GITHUB_REPO = "update_github_repo"
+        const val DEFAULT_GITHUB_REPO = "raphuchur/feltstack"
 
         fun normalizeRepoSlug(raw: String): String {
             val cleaned = raw.trim()
@@ -169,6 +170,14 @@ object AppUpdateManager {
     val currentVersionCode: Int = BuildConfig.VERSION_CODE
 
     val LOCAL_FALLBACK_CHANGELOG: List<ChangelogEntry> = listOf(
+        ChangelogEntry(
+            version = "1.2.1",
+            date = "2026-12-07",
+            notes = listOf(
+                "GitHub-Actions-Build behoben: Wechsel auf JDK 21 und direkte Android-SDK-Lizenzannahme ohne das veraltete tools-Paket.",
+                "Standard-Repository raphuchur/feltstack als Fallback für die In-App-Update-Prüfung hinterlegt."
+            )
+        ),
         ChangelogEntry(
             version = "1.2.0",
             date = "2026-12-07",
